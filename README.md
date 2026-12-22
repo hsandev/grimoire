@@ -15,7 +15,6 @@ Finished and working.
 | Tool | What it does | Made in | Source |
 |---|---|---|---|
 | **aur-check** | Checks every package on an Arch machine against the CVE tracker, then looks at the AUR ones for what no tracker covers: orphans, strangers, sudden arrivals | Bash | [Open](https://github.com/hsandev/dotfiles/blob/main/dot_local/bin/executable_aur-check) |
-| **nta** | Opens a packet capture, rebuilds every flow, and names port scans, SYN floods and attack strings. Built by a team of four students | C | Not public yet |
 
 ## In the forge
 
