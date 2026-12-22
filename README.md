@@ -2,11 +2,11 @@
 
 <img src="./banner.svg" width="100%" alt="Grimoire. Security tools, written one at a time. Nothing is listed as built until it works.">
 
-**[Bound](#bound)** &nbsp;/&nbsp; **[In the forge](#in-the-forge)** &nbsp;/&nbsp; **[Rules](#rules)** &nbsp;/&nbsp; **[Site](https://hsan-gg.vercel.app)**
+**[Bound](#bound)** &nbsp;/&nbsp; **[In the forge](#in-the-forge)** &nbsp;/&nbsp; **[Rules](#rules)** &nbsp;/&nbsp; **[Site](https://hsandev.vercel.app)**
 
 </div>
 
-Small security tools by [Hsan Ghorbel](https://github.com/hsan-gg), a telecommunications student who plays pwn and reverse engineering. Each one exists because I wanted to understand something, and building it was the way in.
+Small security tools by [Hsan Ghorbel](https://github.com/hsandev), a telecommunications student who plays pwn and reverse engineering. Each one exists because I wanted to understand something, and building it was the way in.
 
 ## Bound
 
@@ -14,7 +14,7 @@ Finished and working.
 
 | Tool | What it does | Made in | Source |
 |---|---|---|---|
-| **aur-check** | Checks every package on an Arch machine against the CVE tracker, then looks at the AUR ones for what no tracker covers: orphans, strangers, sudden arrivals | Bash | [Open](https://github.com/hsan-gg/dotfiles/blob/main/dot_local/bin/executable_aur-check) |
+| **aur-check** | Checks every package on an Arch machine against the CVE tracker, then looks at the AUR ones for what no tracker covers: orphans, strangers, sudden arrivals | Bash | [Open](https://github.com/hsandev/dotfiles/blob/main/dot_local/bin/executable_aur-check) |
 | **nta** | Opens a packet capture, rebuilds every flow, and names port scans, SYN floods and attack strings. Built by a team of four students | C | Not public yet |
 
 ## In the forge
